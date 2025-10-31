@@ -14,20 +14,6 @@ class CounterScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text('Counter with Cubit'), // optional key
-        actions: [
-          IconButton(
-            icon: const Icon(Icons.language),
-            onPressed: () {
-              context.read<LocaleCubit>().toggleLocale(context);
-            },
-          ),
-          IconButton(
-            icon: const Icon(Icons.dark_mode),
-            onPressed: () {
-              context.read<ThemeCubit>().toggleTheme();
-            },
-          ),
-        ],
       ),
       body: Center(
         child: BlocBuilder<CounterCubit, int>(
